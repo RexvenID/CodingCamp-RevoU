@@ -40,7 +40,7 @@ Komponen navigasi yang konsisten di setiap halaman.
 ```html
 <nav class="navbar">
   <div class="nav-brand">YourName</div>
-  <button class="nav-toggle" aria-label="Toggle navigation">
+  <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
     <span></span><span></span><span></span>
   </button>
   <ul class="nav-links">

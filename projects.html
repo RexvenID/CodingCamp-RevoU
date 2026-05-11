@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Projects — Personal Website</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-brand">Arya Pratama</div>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">About Me</a></li>
+      <li><a href="projects.html" class="nav-link active">My Projects</a></li>
+      <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <div class="page-header animate-on-scroll">
+      <h1>My Projects</h1>
+      <p>A collection of projects I've worked on</p>
+    </div>
+
+    <div class="projects-grid">
+
+      <article class="card animate-on-scroll">
+        <div class="card-body">
+          <h3 class="card-title">Weather Dashboard</h3>
+          <p class="card-description">Aplikasi web yang menampilkan data cuaca real-time menggunakan OpenWeatherMap API. Dilengkapi dengan fitur pencarian kota, tampilan 5-hari ke depan, dan visualisasi suhu berbasis Chart.js.</p>
+          <a href="https://github.com/aryapratama/weather-dashboard" class="card-link" target="_blank" rel="noopener noreferrer">View Project →</a>
+        </div>
+      </article>
+
+      <article class="card animate-on-scroll">
+        <div class="card-body">
+          <h3 class="card-title">Task Manager App</h3>
+          <p class="card-description">Aplikasi manajemen tugas berbasis React dengan fitur drag-and-drop, kategori, dan filter prioritas. Data disimpan secara lokal menggunakan localStorage sehingga tetap tersedia setelah halaman di-refresh.</p>
+          <a href="https://github.com/aryapratama/task-manager-app" class="card-link" target="_blank" rel="noopener noreferrer">View Project →</a>
+        </div>
+      </article>
+
+      <article class="card animate-on-scroll">
+        <div class="card-body">
+          <h3 class="card-title">E-Commerce Landing Page</h3>
+          <p class="card-description">Halaman landing produk e-commerce yang responsif dan dioptimalkan untuk konversi. Dibangun dengan HTML, CSS Grid, dan animasi CSS murni tanpa framework, dengan skor Lighthouse di atas 95.</p>
+          <a href="https://github.com/aryapratama/ecommerce-landing" class="card-link" target="_blank" rel="noopener noreferrer">View Project →</a>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

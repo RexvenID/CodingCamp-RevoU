@@ -8,25 +8,25 @@ Implementasi website personal modern minimalis menggunakan HTML, CSS, dan Vanill
 
 ## Tasks
 
-- [ ] 1. Setup struktur proyek dan file dasar
+- [x] 1. Setup struktur proyek dan file dasar
   - Buat direktori `css/` dan `js/`
   - Buat file `css/style.css` dengan CSS custom properties (design tokens): warna, tipografi, spacing, dan animasi
   - Buat file `js/main.js` dengan fungsi `initScrollAnimations()` dan `initMobileNav()`
   - Definisikan CSS class `.animate-on-scroll` (initial state: opacity 0, translateY 24px) dan `.animate-on-scroll.visible` (visible state)
   - _Requirements: 5.1, 5.2, 5.3, 6.1, 6.2, 6.3_
 
-- [ ] 2. Implementasi Navigation Bar
-  - [ ] 2.1 Buat komponen navbar HTML yang konsisten (brand, hamburger toggle, nav-links)
+- [x] 2. Implementasi Navigation Bar
+  - [x] 2.1 Buat komponen navbar HTML yang konsisten (brand, hamburger toggle, nav-links)
     - Sertakan `aria-label` dan `aria-expanded` pada tombol hamburger untuk aksesibilitas
     - Tambahkan class `active` secara langsung di HTML pada tautan halaman yang sesuai
     - _Requirements: 1.1, 1.2, 1.4_
 
-  - [ ] 2.2 Implementasi CSS navbar
+  - [x] 2.2 Implementasi CSS navbar
     - Tulis CSS untuk navbar: layout horizontal desktop, hover effect underline animasi pada `.nav-link::after`
     - Tulis CSS mobile (< 768px): sembunyikan `.nav-links` secara default, tampilkan hamburger toggle, tampilkan `.nav-links.open` sebagai flex column
     - _Requirements: 1.3, 1.5, 6.4, 6.5_
 
-  - [ ] 2.3 Implementasi `initMobileNav()` di `js/main.js`
+  - [x] 2.3 Implementasi `initMobileNav()` di `js/main.js`
     - Toggle class `open` pada `.nav-links` saat tombol hamburger diklik
     - Update `aria-expanded` sesuai state
     - Lakukan null-check sebelum menambahkan event listener
@@ -37,8 +37,8 @@ Implementasi website personal modern minimalis menggunakan HTML, CSS, dan Vanill
     - Test: null-check tidak melempar error jika elemen tidak ditemukan
     - _Requirements: 1.3_
 
-- [ ] 3. Implementasi halaman About Me (`index.html`)
-  - [ ] 3.1 Buat `index.html` dengan struktur lengkap
+- [x] 3. Implementasi halaman About Me (`index.html`)
+  - [x] 3.1 Buat `index.html` dengan struktur lengkap
     - Sertakan `<nav>` dengan active state pada tautan "About Me"
     - Buat section Hero: foto profil (`.profile-photo`), nama, tagline — semua dengan class `animate-on-scroll`
     - Buat section About: deskripsi 2–3 paragraf dengan class `animate-on-scroll`
@@ -46,21 +46,21 @@ Implementasi website personal modern minimalis menggunakan HTML, CSS, dan Vanill
     - Link ke `css/style.css` dan `js/main.js`
     - _Requirements: 2.1, 2.2, 2.3, 2.4_
 
-  - [ ] 3.2 Tulis CSS untuk halaman About Me
+  - [x] 3.2 Tulis CSS untuk halaman About Me
     - Style untuk `.hero`, `.profile-photo` (fallback background-color jika gambar gagal muat), `.hero-name`, `.hero-tagline`
     - Style untuk `.about` section
     - Style untuk `.skills-list` dan `.skill-tag` (badge/tag appearance)
     - _Requirements: 2.1, 2.2, 2.4, 6.1, 6.2, 6.3_
 
-- [ ] 4. Implementasi halaman My Projects (`projects.html`)
-  - [ ] 4.1 Buat `projects.html` dengan struktur lengkap
+- [x] 4. Implementasi halaman My Projects (`projects.html`)
+  - [x] 4.1 Buat `projects.html` dengan struktur lengkap
     - Sertakan `<nav>` dengan active state pada tautan "My Projects"
     - Buat page header dengan class `animate-on-scroll`
     - Buat `.projects-grid` berisi minimal satu `<article class="card animate-on-scroll">` dengan judul, deskripsi, dan tautan eksternal (`target="_blank" rel="noopener noreferrer"`)
     - Link ke `css/style.css` dan `js/main.js`
     - _Requirements: 3.1, 3.4_
 
-  - [ ] 4.2 Tulis CSS untuk halaman My Projects
+  - [x] 4.2 Tulis CSS untuk halaman My Projects
     - Style untuk `.projects-grid`: mobile-first 1 kolom, 2 kolom pada ≥ 600px, 3 kolom pada ≥ 1024px
     - Style untuk `.card`: hover effect `translateY(-4px) scale(1.02)` dan box-shadow
     - _Requirements: 3.2, 3.3, 6.4_
@@ -70,8 +70,8 @@ Implementasi website personal modern minimalis menggunakan HTML, CSS, dan Vanill
     - Verifikasi setiap `.card` memiliki `.card-title` non-kosong, `.card-description` non-kosong, dan `.card-link` dengan `href` valid
     - **Validates: Requirements 3.1, 3.4**
 
-- [ ] 5. Implementasi halaman Contact Us (`contact.html`)
-  - [ ] 5.1 Buat `contact.html` dengan struktur lengkap
+- [x] 5. Implementasi halaman Contact Us (`contact.html`)
+  - [x] 5.1 Buat `contact.html` dengan struktur lengkap
     - Sertakan `<nav>` dengan active state pada tautan "Contact Us"
     - Buat page header dan tagline dengan class `animate-on-scroll`
     - Buat `.contact-links` berisi: tautan `mailto:` untuk email, minimal dua tautan media sosial (LinkedIn, GitHub) — semua dengan class `animate-on-scroll`
@@ -80,7 +80,7 @@ Implementasi website personal modern minimalis menggunakan HTML, CSS, dan Vanill
     - Link ke `css/style.css` dan `js/main.js`
     - _Requirements: 4.1, 4.2, 4.5_
 
-  - [ ] 5.2 Tulis CSS untuk halaman Contact Us
+  - [x] 5.2 Tulis CSS untuk halaman Contact Us
     - Style untuk `.contact-section`, `.contact-links`, `.contact-item`
     - Hover effect pada `.contact-item`: perubahan warna ke `--color-accent` dan `translateX(4px)`
     - _Requirements: 4.3, 4.4, 6.3_
@@ -93,8 +93,8 @@ Implementasi website personal modern minimalis menggunakan HTML, CSS, dan Vanill
     - Verifikasi semua tautan email di halaman Contact memiliki `href` yang diawali `mailto:`
     - **Validates: Requirements 4.1**
 
-- [ ] 6. Implementasi Scroll Animation System
-  - [ ] 6.1 Implementasi `initScrollAnimations()` di `js/main.js`
+- [x] 6. Implementasi Scroll Animation System
+  - [x] 6.1 Implementasi `initScrollAnimations()` di `js/main.js`
     - Gunakan Intersection Observer API dengan threshold 0.15
     - Tambahkan class `visible` pada elemen saat `isIntersecting = true`
     - Panggil `observer.unobserve()` setelah animasi dijalankan (animasi hanya sekali)
@@ -115,11 +115,11 @@ Implementasi website personal modern minimalis menggunakan HTML, CSS, dan Vanill
     - Verifikasi nilai `--transition-duration` berada dalam rentang 300ms–800ms
     - **Validates: Requirements 5.3**
 
-- [ ] 7. Checkpoint — Pastikan semua halaman berfungsi
+- [x] 7. Checkpoint — Pastikan semua halaman berfungsi
   - Pastikan semua tests pass, tanyakan kepada user jika ada pertanyaan.
 
-- [ ] 8. Validasi desain dan aksesibilitas
-  - [ ] 8.1 Verifikasi CSS design tokens
+- [x] 8. Validasi desain dan aksesibilitas
+  - [x] 8.1 Verifikasi CSS design tokens
     - Pastikan `:root` hanya mendefinisikan maksimal tiga warna utama (`--color-primary`, `--color-accent`, `--color-bg`)
     - Pastikan `--font-size-base` bernilai 16px dan semua body text menggunakan ukuran ≥ 16px
     - Pastikan whitespace antar elemen menggunakan spacing variables (`--space-sm` hingga `--space-xl`)
@@ -133,12 +133,12 @@ Implementasi website personal modern minimalis menggunakan HTML, CSS, dan Vanill
     - Verifikasi `--font-size-base` bernilai ≥ 16px
     - **Validates: Requirements 6.2**
 
-  - [ ] 8.3 Verifikasi responsivitas
+  - [x] 8.3 Verifikasi responsivitas
     - Pastikan layout berfungsi pada lebar 320px (mobile minimum) hingga 1440px (desktop)
     - Pastikan hamburger menu berfungsi pada layar < 768px
     - _Requirements: 6.4, 6.5_
 
-- [ ] 9. Final Checkpoint — Pastikan semua tests pass
+- [x] 9. Final Checkpoint — Pastikan semua tests pass
   - Pastikan semua tests pass, tanyakan kepada user jika ada pertanyaan.
 
 ---
